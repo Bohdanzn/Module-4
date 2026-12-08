@@ -23,6 +23,8 @@ def print_directory_tree(path, prefix=""):
             print(prefix + connector + Fore.BLUE + item.name + Style.RESET_ALL)
             new_prefix = prefix + ("    " if is_last else "│   ")
             print_directory_tree(item, new_prefix)
+        else:
+            print(prefix + connector + Fore.GREEN + item.name + Style.RESET_ALL)
 def main():
     if len(sys.argv) != 2:
         print("Будь ласка, вкажіть шлях до директорії.")

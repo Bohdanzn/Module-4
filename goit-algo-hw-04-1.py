@@ -13,7 +13,7 @@ def total_salary(path):
                     continue
 
                 name, salary = line.split(",")
-                total += int(salary.strip())
+                total += float(salary.strip())
                 count += 1
 
         if count == 0:
