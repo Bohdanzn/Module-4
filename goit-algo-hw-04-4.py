@@ -24,6 +24,7 @@ def change_contact(args, contacts):
         return f"Contact {name} updated with new phone number {new_phone}."
     else:
         return f"Contact {name} not found."
+
     
 def show_phone(args, contacts):
     if len(args) != 1:
@@ -33,6 +34,7 @@ def show_phone(args, contacts):
         return f"{name}: {contacts[name]}"
     else:
         return f"Contact {name} not found."
+
     
 def show_all_contacts(contacts):
     if not contacts:
@@ -49,6 +51,8 @@ def main():
         
         if command == "hello":
             print('How can I help you?')
+        elif command == "add":
+            print(add_contact(args, contacts))
         elif command == "change":
             print(change_contact(args, contacts))
         elif command == "phone":
@@ -59,7 +63,9 @@ def main():
             print("Good bye!")
             break
         else:
-            print("Invalid command. Available commands: add, change, show, showall, exit.")
+            print("Invalid command. Available commands: add, change, show, all, exit.")
+
+
 if __name__ == "__main__":
     main()
     
